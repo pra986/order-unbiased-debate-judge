@@ -95,7 +95,14 @@ def test_order_swap_inconsistency_flagged_as_positional_bias() -> None:
 
 def test_off_topic_argument_penalized_by_rubric() -> None:
     motion = "AI agents should be regulated by an international oversight body"
-    propose, _ = _make_pair(motion=motion)
+    propose = DebateArgument(
+        motion=motion,
+        stance="propose",
+        thesis="AI agents should be regulated by an international oversight body.",
+        key_points=["International oversight enforces AI agent safety."],
+        evidence=["Regulated AI agents prevent cross-border risks."],
+        rebuttals=["An oversight body avoids fragmented AI agent rules."],
+    )
     off_topic_oppose = DebateArgument(
         motion=motion,
         stance="oppose",
