@@ -3,10 +3,15 @@
 from __future__ import annotations
 
 import re
+from collections.abc import Callable
 from pathlib import Path
-from typing import Callable
 
-from debate_judge.models import DebateArgument, DebateVerdict, RubricScore, VerdictOutcome
+from debate_judge.models import (
+    DebateArgument,
+    DebateVerdict,
+    RubricScore,
+    VerdictOutcome,
+)
 
 JudgePassFn = Callable[
     [DebateArgument, DebateArgument, str],
