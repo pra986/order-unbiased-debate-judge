@@ -6,7 +6,6 @@ from typing import Literal
 
 from pydantic import BaseModel, Field
 
-
 Stance = Literal["propose", "oppose"]
 VerdictOutcome = Literal["propose", "oppose", "tie"]
 
