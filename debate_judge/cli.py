@@ -7,7 +7,6 @@ from pathlib import Path
 
 from debate_judge.engine import OrderUnbiasedDebateJudge
 
-
 DEFAULT_MOTION = "AI agents should be regulated by an international oversight body"
 
 
